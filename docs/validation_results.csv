@@ -1,0 +1,11 @@
+signal,target,billing_year,positives,auc,auc_ci_low,auc_ci_high
+units_per_patient,fraud_or_program_crime,2023,91,0.627,0.566,0.689
+units_per_patient,fraud_or_program_crime,2024,48,0.630,0.548,0.714
+isolation_forest,fraud_or_program_crime,2024,48,0.635,0.559,0.709
+logistic_regression_cv,fraud_or_program_crime,2024,48,0.533,0.446,0.613
+growth_percentile,fraud_or_program_crime,2024,48,0.368,0.270,0.460
+units_per_patient,any_exclusion,2023,266,0.591,0.553,0.628
+units_per_patient,any_exclusion,2024,147,0.572,0.518,0.625
+isolation_forest,any_exclusion,2024,147,0.609,0.564,0.650
+logistic_regression_cv,any_exclusion,2024,147,0.550,0.499,0.598
+growth_percentile,any_exclusion,2024,147,0.362,0.310,0.412
